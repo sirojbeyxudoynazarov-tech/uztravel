@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UzTravel Ekoturizm</title>
+<style>
+body{font-family:Arial,sans-serif;margin:0;background:#f4f4f4;}
+header{background:#0a6cff;color:white;padding:50px 20px;text-align:center;}
+header h1{margin:0;font-size:2.5em;}
+nav{background:#333;padding:12px;text-align:center;}
+nav a{color:white;margin:0 15px;text-decoration:none;font-weight:bold;transition:0.3s;}
+nav a:hover{color:#0af;}
+section{padding:40px 20px;text-align:center;}
+.places, .guides{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+.card{background:white;padding:20px;border-radius:12px;box-shadow:0 5px 15px rgba(0,0,0,0.1);width:250px;transition:0.3s;}
+.card:hover{transform:translateY(-5px);box-shadow:0 10px 25px rgba(0,0,0,0.2);}
+.card img{width:100%;border-radius:12px;height:160px;object-fit:cover;margin-bottom:10px;}
+form{max-width:500px;margin:auto;display:flex;flex-direction:column;gap:15px;}
+input, select, button{padding:12px;border-radius:8px;border:1px solid #ccc;font-size:1em;}
+button{background:#ff6f00;color:white;border:none;cursor:pointer;font-weight:bold;transition:0.3s;}
+button:hover{opacity:0.9;background:#e65c00;}
+footer{background:#222;color:white;text-align:center;padding:20px;}
+@media(max-width:600px){
+    .places, .guides{flex-direction:column;align-items:center;}
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>UzTravel</h1>
+<p>O‘zbekiston ekoturizm maskanlariga professional sayohatlar</p>
+</header>
+
+<nav>
+<a href="#about">Biz haqimizda</a>
+<a href="#places">Ekoturizm joylari</a>
+<a href="#guides">Gidlar</a>
+<a href="#order">Buyurtma</a>
+<a href="#contact">Aloqa</a>
+</nav>
+
+<section id="about">
+<h2>Biz haqimizda</h2>
+<p>UzTravel sizni O‘zbekistonning eng go‘zal ekoturizm joylariga olib boradi. Har bir gid o‘z hududining mutaxassisi.</p>
+</section>
+
+<section id="places">
+<h2>Ekoturizm maskanlari</h2>
+<div class="places">
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Chimyon.jpg" alt="Chimyon tog'lari"><h3>Chimyon tog‘lari</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/0/0c/Zomin.jpg" alt="Zomin"><h3>Zomin</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/2/20/Orol.jpg" alt="Orol dengizi"><h3>Orol dengizi</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/e/eb/Boysun.jpg" alt="Boysun"><h3>Boysun tog‘lari</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/4/48/Hisor.jpg" alt="Hisor"><h3>Hisor tog‘lari</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Kumushkon.jpg" alt="Kumushkon"><h3>Kumushkon qishlog‘i</h3></div>
+<div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/5/5d/Chorvoq.jpg" alt="Chorvoq"><h3>Chorvoq suv ombori</h3></div>
+</div>
+</section>
+
+<section id="guides">
+<h2>Bizning gidlar</h2>
+<div class="guides">
+<div class="card"><h3>Ali</h3><p>Mutaxassis: Zomin, Orol dengizi, Boysun tog‘lari</p></div>
+<div class="card"><h3>Bekzod</h3><p>Mutaxassis: Hisor tog‘lari, Kumushkon qishlog‘i</p></div>
+<div class="card"><h3>Nigora</h3><p>Mutaxassis: Chorvoq suv ombori, Chimyon tog‘i</p></div>
+</div>
+</section>
+
+<section id="order">
+<h2>Buyurtma berish</h2>
+<form id="orderForm">
+<label for="guide">Gidni tanlang:</label>
+<select name="guide" id="guide" required>
+<option value="">--Tanlang--</option>
+<option value="Ali">Ali (Zomin, Orol dengizi, Boysun tog‘lari)</option>
+<option value="Bekzod">Bekzod (Hisor tog‘lari, Kumushkon qishlog‘i)</option>
+<option value="Nigora">Nigora (Chorvoq suv ombori, Chimyon tog‘i)</option>
+</select>
+
+<input type="text" name="name" placeholder="Ismingiz" required>
+
+<!-- Tug‘ilgan sana o‘zbekcha -->
+<label for="birthdate">Tug‘ilgan sanangiz:</label>
+<input type="date" name="birthdate" required>
+
+<label for="gender">Jinsingiz:</label>
+<select name="gender" required>
+<option value="">--Tanlang--</option>
+<option value="Erkak">Erkak</option>
+<option value="Ayol">Ayol</option>
+</select>
+
+<input type="text" name="nationality" placeholder="Millatingiz" required>
+<input type="text" name="origin" placeholder="Qayerdansiz" required>
+
+<label for="place">Sayohat joyi:</label>
+<select name="place" id="place" required>
+<option value="">--Xaritada tanlang--</option>
+<option value="Chimyon tog'lari">Chimyon tog‘lari</option>
+<option value="Zomin">Zomin</option>
+<option value="Orol dengizi">Orol dengizi</option>
+<option value="Boysun tog'lari">Boysun tog‘lari</option>
+<option value="Hisor tog'lari">Hisor tog‘lari</option>
+<option value="Kumushkon qishlog‘i">Kumushkon qishlog‘i</option>
+<option value="Chorvoq suv ombori">Chorvoq suv ombori</option>
+</select>
+
+<input type="tel" name="phone" placeholder="Telefon raqamingiz" required>
+<button type="submit">Buyurtma berish</button>
+</form>
+<p id="msg"></p>
+</section>
+
+<section id="contact">
+<h2>Aloqa</h2>
+<p>Telefon: +998 94 352 05 29</p>
+<p>Email: info@uztravel.uz</p>
+</section>
+
+<footer>
+<p>© 2026 UzTravel | Tel: +998 94 352 05 29</p>
+</footer>
+
+<script>
+const telegramToken = "8618963919:AAH1A1LgR2gxvwveb01oyc_jWh34VUQnbXA";
+const chatId = "5815570421";
+
+document.getElementById("orderForm").addEventListener("submit", function(e){
+    e.preventDefault();
+    const name = this.name.value;
+    const birthdate = this.birthdate.value;
+    const gender = this.gender.value;
+    const nationality = this.nationality.value;
+    const origin = this.origin.value;
+    const place = this.place.value;
+    const phone = this.phone.value;
+    const guide = this.guide.value;
+
+    if(!guide){
+        alert("Iltimos, gidni tanlang!");
+        return;
+    }
+
+    const message = `📩 Yangi buyurtma!\nIsm: ${name}\nTug‘ilgan sana: ${birthdate}\nJinsi: ${gender}\nMillati: ${nationality}\nQayerdan: ${origin}\nJoy: ${place}\nTelefon: ${phone}\nGid: ${guide}`;
+
+    fetch(`https://api.telegram.org/bot${telegramToken}/sendMessage?chat_id=${chatId}&text=${encodeURIComponent(message)}`)
+    .then(res=>{
+        document.getElementById("msg").innerText = "Tashakkur, buyurtmangiz qabul qilindi ✅";
+        this.reset();
+    })
+    .catch(err=>{
+        document.getElementById("msg").innerText = "Xatolik yuz berdi ❌";
+    });
+});
+</script>
+
+</body>
+</html>
